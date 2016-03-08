@@ -9,7 +9,7 @@
 
 ### Related parts of our lab
 ##### 2. NFS Mounting
-此部份中，將在 Ubuntu 主機上設定 NFS 伺服器，並掛載至 Niterogen6X。
+此部份中，將在 Ubuntu 主機上設定 NFS 伺服器，重新編譯 Kernel 供 Nitrogen6X 使用。並掛載 NFS。
 ##### 3. NFS root
 此部份中，將在 NFS 伺服器中建構 root file system。
 ##### 4. Boot Nitrogen6X with NFS
