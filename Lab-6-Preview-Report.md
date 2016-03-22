@@ -21,4 +21,4 @@
 ##### 7. Create a custom layer
 Yocto 使用 Layers 的結構組織各種套件。此部份將練習如何新增一個 layer，內含有自訂的程式功能。
 ### Questions about the topic or our lab
-* Yocto 與 Linux 其他發行版本最主要的差異為何？
+* 為何選用 Yocto？與其他 Build tools 的差異主要為何？
