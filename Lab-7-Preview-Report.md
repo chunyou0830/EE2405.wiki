@@ -20,7 +20,7 @@
 ## System emulator
 ### Introduction
 * QEMU: 是一套模擬處理器的自由軟體。經由 kqemu 加速器，QEMU 能模擬至接近真實電腦的速度。可以模擬 x86、AMD64、MIPS R4000、ARM v6, v7、Sun SPARC sun3 與 PowerPC 等架構。
-* oprofile: oprofile 是 Linux 平台上的性能分析工具。支援基於事件採樣（event based sampling）和基於時間的採樣（time based sampling）。
+* oprofile: oprofile 是 Linux 平台上的性能分析工具。支援基於事件採樣（event based sampling）和基於時間的採樣（time based sampling）。Event Based 是基於特定事件發生時進行採樣；而 Time Based 則是借助 OS Clock Interrupt 的機制，每個Interrupt 都會記錄採樣。
 
 ### Related parts of our lab
 ##### 3. Running a Yocto Image in QEMU
