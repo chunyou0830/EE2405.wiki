@@ -17,17 +17,19 @@
 ##### 5. Go Certain Distances , 6. Making Polygonal Paths
 在 5. 中，則透過馬達轉速、輪徑概略計算固定轉速下的車行距離與車體轉動角度。
 經過計算後，我們即可精確控制車體的移動。因此在 6. 中，即可控制車體行走固定的方向、距離，進而使軌跡形成圖形等。
+##### Other parts using sensors to navigate
+其他部份中，使用各種外部裝置控制馬達，以改變車行方向。例如用觸鬚（Whisker）改變電阻以控制左右轉、紅外線（Infrared Flashlights），或使用超音波感應器進行測距等。
 
 ### Questions about the topic or our lab
 * BOE 是否可以控制直流或步進馬達？
 
 ## Compass sensors
 ### Introduction
-* : 。
+* Compass sensor: 地磁感測器。三維的地磁感應器由三維磁阻感測器、雙軸傾角感測器和計算晶片構成。三維磁阻感測器用來測量地球 磁場，傾角感測器是在磁力儀非水平狀態時進行補償；計算晶片處理磁力儀和傾角感測器的信號以及數據輸出和軟鐵、硬鐵補償。該磁力儀是採用三個互相垂直的磁阻感測器，每個軸向上的感測器檢測在該方向上的地磁強度。
 
 ### Related parts of our lab
-##### 1. Install SimpleIDE for Propeller C development
-在
+##### 12. 3-Axis Digital Compass HMC5883L
+在 12. 部份中，將使用 BOE 的 I2C 功能與感測器通訊。使用 `i2c_newbus` 開啟 driver ，使用 `compass_init` 初始化感測器。最後使用 `compass_read` 讀取來自 I2C Bus 的資料。
 
 ### Questions about the topic or our lab
 * N/A
