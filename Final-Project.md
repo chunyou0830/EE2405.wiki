@@ -7,7 +7,7 @@
 * 前車距離感應：使用 BoeBot 裝載的超音波感應器進行前方車輛或障礙物的距離感應。
 * 左右車道感應與切換：使用額外的超音波感測器向左後與右後方進行距離感應。切換車道時，打出左/右方向燈。
 
-## List of software or hardware components for midterm
+## List of software or hardware component
 ### Software
 * OpenCV webcam capture, edge detection, perspective transformation program
 * Ultrasonic data capture and calculation program
