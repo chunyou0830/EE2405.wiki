@@ -37,8 +37,9 @@
 
 ## Problems Encountered and Solution
 
-### 第一部份：後置攝影機影像無線傳輸
+* 原本影像無線傳輸架構希望使用 Serial JPEG Camera 並透過藍芽進行序列傳輸，然因藍芽訊號較為不穩，且程式也要另外撰寫，因此後來改使用 IP Camera 的形式並自架無線 AP 取代之。後來在傳輸影像時，由於發現 latency 過高，長達 6 ~ 8 秒，因此將車輛端的 frame rate 降低為 3 ~ 5 fps，解析度降低為 320*172 px，並將電腦 OpenCV 端的處理速度加快，以解決延遲過高以及 buffer 讀取不及的問題。
 * 由於使用霍夫直線偵測，因此當攝影機角度過大時，容易拍到所在車道以外的車道線。當其他不相關的車道線也納入計算時，就會產生偏差。原本上網搜尋後，希望能透過與前一幀比對的方式，計算每條線的權重比例，進而過濾不相干的線條，但因為時間有限未能做成。
+* 原本範例中 `XBee` 物件宣告在 `MainWindows` 底下，因此 `ImageProcess` 無法直接存取，解決方法則將 `XBee` 物件直接於 `ImageProcess` 初始化時宣告之。另外，使用 `XBee` 傳輸時，由於原先給的範例程式有 delay 等待回應。但在控制車輛時，獲取指令的頻率應該要更快以追求控制即時性，因此將 delay 並等待回應的程式碼刪除。
 
 ## Supplements
 * [Youtlbe 播放清單連結](https://www.youtube.com/playlist?list=PL01sismmptWJDAm9lDQD8BpnGx5VQoIk9)
